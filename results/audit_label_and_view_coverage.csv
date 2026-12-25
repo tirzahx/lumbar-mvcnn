@@ -1,0 +1,4 @@
+split,study_level_pairs,eligible_pairs,pairs_missing_one_or_more_labels,pairs_with_fewer_than_two_views
+test,1205,1169,36,0
+train,5610,5375,230,5
+validation,1200,1163,37,0

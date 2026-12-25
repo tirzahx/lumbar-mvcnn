@@ -1,0 +1,6 @@
+ensemble,condition,t_gt0,t_gt1,validation_qwk
+0.5 * EfficientNet-B3 + 0.5 * MobileNetV3-Small,spinal_canal_stenosis,0.4,0.42500000000000004,0.7182907446303726
+0.5 * EfficientNet-B3 + 0.5 * MobileNetV3-Small,left_neural_foraminal_narrowing,0.375,0.4,0.5170624669437924
+0.5 * EfficientNet-B3 + 0.5 * MobileNetV3-Small,right_neural_foraminal_narrowing,0.45000000000000007,0.475,0.5145313694345207
+0.5 * EfficientNet-B3 + 0.5 * MobileNetV3-Small,left_subarticular_stenosis,0.4,0.42500000000000004,0.6620076229240128
+0.5 * EfficientNet-B3 + 0.5 * MobileNetV3-Small,right_subarticular_stenosis,0.42500000000000004,0.45000000000000007,0.6529517037799664

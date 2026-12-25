@@ -1,0 +1,11 @@
+augmentation,setting,probability_or_scope
+Resize,300x300,Always
+Horizontal flip,All three views flipped consistently; bilateral labels remapped,p=0.5 during training
+Rotate,limit=15 degrees,p=0.6
+ShiftScaleRotate,shift=0.05; scale=0.1; rotate=10 degrees,p=0.5
+ElasticTransform,alpha=120; sigma=6,OneOf with GridDistortion; outer p=0.3
+GridDistortion,default Albumentations settings,OneOf with ElasticTransform; outer p=0.3
+RandomBrightnessContrast,brightness=0.25; contrast=0.25,p=0.5
+Gaussian noise,Albumentations defaults,p=0.2
+CoarseDropout,max_holes=4; max_height=20; max_width=20; fill=0,p=0.3
+Normalization,mean=0.5; std=0.5,Always

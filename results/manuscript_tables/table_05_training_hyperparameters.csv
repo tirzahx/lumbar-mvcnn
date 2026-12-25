@@ -1,0 +1,16 @@
+hyperparameter,value
+Stage 1 epochs,B3=10; MV3=10
+Stage 1 backbone,Backbone parameters frozen; BatchNorm running statistics may still update in train mode
+Stage 2 maximum epochs,B3=35; MV3=35
+Stage 1 learning rate,B3=0.001; MV3=0.001
+Stage 2 learning rate,B3=7e-05; MV3=7e-05
+Unfrozen backbone blocks,B3=3; MV3=2
+Batch size,B3=10; MV3=16
+Optimizer,AdamW
+Weight decay,0.0001
+Ordinal loss,Sum of independent cumulative focal-BCE losses; no class weights passed to loss
+Focal gamma,1.5
+Sampling,WeightedRandomSampler using averaged inverse class frequency across five condition labels
+Mixup probability,0.5
+Mixup alpha,0.3
+Early stopping patience,8

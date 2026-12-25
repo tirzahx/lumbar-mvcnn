@@ -1,0 +1,7 @@
+component,EfficientNet-B3,MobileNetV3-Small
+Backbone,"efficientnet_b3, ImageNet pretrained","mobilenetv3_small_100, ImageNet pretrained"
+Input,"300x300, 1 channel, 3 slices/view","300x300, 1 channel, 3 slices/view"
+Feature dimensions,1536/view; 4608 concatenated,1024/view; 3072 concatenated
+Fusion,FC 512 -> BN -> ReLU -> Dropout(0.25) -> FC 256 -> BN -> ReLU -> Dropout(0.25),Same
+Ordinal heads,5 independent condition heads; 2 cumulative logits/head,5 independent condition heads; 2 cumulative logits/head
+Total parameters,34581778,6261514

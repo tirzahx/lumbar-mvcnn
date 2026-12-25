@@ -1,0 +1,16 @@
+level,view,unique_studies
+L1_L2,axial_t2,1594
+L1_L2,sagittal_t1,1601
+L1_L2,sagittal_t2,1596
+L2_L3,axial_t2,1594
+L2_L3,sagittal_t1,1601
+L2_L3,sagittal_t2,1596
+L3_L4,axial_t2,1594
+L3_L4,sagittal_t1,1601
+L3_L4,sagittal_t2,1596
+L4_L5,axial_t2,1594
+L4_L5,sagittal_t1,1601
+L4_L5,sagittal_t2,1596
+L5_S1,axial_t2,1594
+L5_S1,sagittal_t1,1601
+L5_S1,sagittal_t2,1596

@@ -1,0 +1,6 @@
+condition,all_errors,high_confidence_errors_gt_0_70,high_confidence_errors_gt_0_80
+spinal_canal_stenosis,143,15,5
+left_neural_foraminal_narrowing,300,51,13
+right_neural_foraminal_narrowing,268,40,15
+left_subarticular_stenosis,302,34,4
+right_subarticular_stenosis,285,41,6

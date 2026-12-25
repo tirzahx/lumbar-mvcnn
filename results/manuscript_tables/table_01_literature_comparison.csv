@@ -1,0 +1,8 @@
+study,input_views,primary_task,evaluation_emphasis,key_limitation
+Lu et al. (2018) [3],Axial + sagittal MRI,Central and foraminal stenosis grading,"Multi-input, multi-task level-wise CNN",No ordinal severity objective
+Lim et al. (2022) [5],Lumbar MRI; multi-compartment,Deep Learning-assisted stenosis reporting,Radiologist productivity and agreement,Workflow study; not a unified ordinal multi-condition benchmark
+Tumko et al. (2024) [4],Sagittal + axial T2 MRI,"Central, lateral-recess, foraminal stenosis",External validation with multi-reader grading,Three-stage pipeline; no explicit ordinal loss
+Won et al. (2025) [6],Axial lumbar MRI,Multi-level stenosis grading,Automated level and grade classification,Axial-focused; limited multi-sequence fusion
+Lee et al. (2026) [7],Axial T2 + sagittal T1,Lumbar stenosis classification,CNN vs transformer; internal/external benchmarking,Primarily dichotomized clinical classification
+Wu et al. (2026) [8],Lumbar MRI,External multi-pathology assessment,Independent validation of SpineNetv2,Specificity-oriented profile; subgroup limitations
+Proposed framework,Sagittal T1 + sagittal T2 + axial T2,Five conditions at five levels,"Ordinal grading, ensemble, ablation, Grad-CAM",Single benchmark; external validation required

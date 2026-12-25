@@ -1,0 +1,75 @@
+{
+  "project": "Multi-view ordinal grading of lumbar spinal stenosis on MRI",
+  "run_timestamp_utc": "2026-12-22T11:24:23.426673+00:00",
+  "seed": 42,
+  "image_size": 300,
+  "slices_per_level": 3,
+  "conditions": [
+    "spinal_canal_stenosis",
+    "left_neural_foraminal_narrowing",
+    "right_neural_foraminal_narrowing",
+    "left_subarticular_stenosis",
+    "right_subarticular_stenosis"
+  ],
+  "levels": [
+    "L1_L2",
+    "L2_L3",
+    "L3_L4",
+    "L4_L5",
+    "L5_S1"
+  ],
+  "backbones": {
+    "efficientnet_b3": "efficientnet_b3",
+    "mobilenetv3_small": "mobilenetv3_small_100"
+  },
+  "training": {
+    "run_training": true,
+    "b3_batch": 10,
+    "mv3_batch": 16,
+    "stage1_epochs": 10,
+    "stage2_epochs": 35,
+    "stage1_lr": 0.001,
+    "stage2_lr": 7e-05,
+    "focal_gamma": 1.5,
+    "mixup_alpha": 0.3,
+    "mixup_probability": 0.5
+  },
+  "inference": {
+    "tta_passes": 16,
+    "ensemble_weights": {
+      "efficientnet_b3": 0.5,
+      "mobilenetv3_small": 0.5
+    },
+    "threshold_objective": "quadratic weighted kappa on validation predictions",
+    "thresholds": {
+      "spinal_canal_stenosis": [
+        0.4,
+        0.42500000000000004
+      ],
+      "left_neural_foraminal_narrowing": [
+        0.375,
+        0.4
+      ],
+      "right_neural_foraminal_narrowing": [
+        0.45000000000000007,
+        0.475
+      ],
+      "left_subarticular_stenosis": [
+        0.4,
+        0.42500000000000004
+      ],
+      "right_subarticular_stenosis": [
+        0.42500000000000004,
+        0.45000000000000007
+      ]
+    }
+  },
+  "ordinal_head_note": "Two independently parameterized cumulative logits per condition; not strict shared-weight CORAL.",
+  "gradcam_note": "Class-specific mean of normalized per-backbone Grad-CAM maps for ensemble-selected cases; not the gradient of the probability-averaged ensemble.",
+  "test_rows": 1169,
+  "test_studies": 241,
+  "checkpoint_files": [
+    "/kaggle/working/checkpoints/best_model_b3.pth",
+    "/kaggle/working/checkpoints/best_model_mv3.pth"
+  ]
+}
